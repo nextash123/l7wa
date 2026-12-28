@@ -1,0 +1,9 @@
+Package: com.nextash.ff
+Name: NEXTASH
+Depends: mobilesubstrate (>= 0.9.5000)
+Version: 1.0.2
+Architecture: iphoneos-arm
+Description: NEXTASH Free Fire panel (OB56)
+Maintainer: NEXTASH
+Author: NEXTASH
+Section: Tweaks

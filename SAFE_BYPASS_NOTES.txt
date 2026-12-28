@@ -1,0 +1,21 @@
+NEXTASH limits (read once)
+
+WHAT WORKS (client)
+- StreamerMode default ON → menu/ESP overlay hidden from many iOS screenshot/capture paths
+  (layer disableUpdateMask). Spectator bot screenshot of the GAME WORLD still sees real play.
+- SoftBypass: JB path hide, ptrace, P_TRACED, dyld name scrub, dladdr mask
+- Overlay class names renamed to neutral UIKit-like strings
+
+WHAT DOES NOT WORK
+- Blocking player reports to Garena over HTTPS: send() sees ciphertext only.
+  Selective "drop report packet" without breaking match needs TLS intercept + protocol map.
+  Full send() block = instant broken game + easy detect.
+- Making aim/ESP "look normal" to behavior bots: soft clamps only.
+- Invisible dylib to a serious memory/module scan: usermode cannot fully vanish.
+
+PLAY SAFE
+- StreamerMode ON
+- SoftClamp aim/recoil
+- Do not play like a script for hours after reports
+
+Version notes in control.
