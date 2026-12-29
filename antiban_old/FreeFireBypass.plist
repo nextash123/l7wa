@@ -1,0 +1,11 @@
+{
+    Filter = {
+        Bundles = (
+            "com.dts.freefireth",
+            "com.dts.freefiremax",
+            "com.dts.freefire.*",
+            "com.garena.game.*",
+            "com.garena.freefire.*"
+        );
+    };
+}
